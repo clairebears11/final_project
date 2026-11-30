@@ -189,6 +189,12 @@ else:
 
 # Feature engineering
 scheduled_speed = distance / (duration / 60)
+if scheduled_speed > 650:
+    st.error(
+        "The flight duration is too short for the selected "
+        "distance. Please enter a realistic flight duration."
+    )
+    st.stop()
 
 input_data = pd.DataFrame([{
     "AIRLINE": airline,
