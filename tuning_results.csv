@@ -1,0 +1,9 @@
+Experiment,n_estimators,learning_rate,max_depth,MAE,RMSE,R2,Run_URL
+8,50,0.05,1,20.716960230696568,35.41452346369722,-0.031048599552024214,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/jg2mbtoz
+1,50,0.01,2,20.938329715252536,35.49171672576847,-0.035548264569677634,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/uc8rulwk
+2,100,0.01,2,20.996818755587608,35.53294404532883,-0.037955455839852936,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/733baoqr
+3,100,0.05,2,21.1137413984676,35.60555765157873,-0.04220203331549843,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/8d5uttdn
+6,150,0.01,3,21.126700071636108,35.60474356860227,-0.042154376191723575,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/44rqn10l
+7,200,0.05,2,21.314741476889033,35.72412576704945,-0.04915475020860649,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/f5jlxejz
+5,100,0.1,3,21.324728157641285,35.91813946593661,-0.06058137683859788,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/puiq40qq
+4,150,0.05,3,21.350434650039663,35.8294786632317,-0.05535193329283028,https://forge.coreweave.com/wandb/clarabears-new-york-university/FlightIQ/runs/6667z67m
