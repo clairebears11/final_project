@@ -422,7 +422,12 @@ downloads, and computational resources on first use.
 
 ## Application Deployment
 
-Public Streamlit application link: Coming soon.
+FlightIQ Analytics is deployed on Streamlit Community Cloud.
+
+[Launch FlightIQ Analytics](https://flightiq-analytics.streamlit.app/)
+
+The application can be accessed directly through a web browser
+without installing Python or running the repository locally.
 
 ## Limitations
 
